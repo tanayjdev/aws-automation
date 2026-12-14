@@ -87,7 +87,7 @@ python s3_download.py
 
 - `s3_operations.py` attempts to create the bucket, writes `test_file.txt` locally, uploads it as `my-first-upload.txt`, and lists the bucket objects.
 - `s3_download.py` downloads the listed objects into the local `downloads/` directory.
-- **Do not run `s3_cleanup.py casually.** It deletes objects returned by its S3 listing call in the configured bucket. Verify the AWS account, region, bucket name and object list before running it. It does not delete the bucket itself.
+- **Do not run `s3_cleanup.py` casually.** It deletes objects returned by its S3 listing call in the configured bucket. Verify the AWS account, region, bucket name and object list before running it. It does not delete the bucket itself.
 
 The scripts need only the permissions relevant to the operations being run. Depending on the script, these may include `ec2:DescribeInstances`, `s3:ListAllMyBuckets`, `s3:CreateBucket`, `s3:ListBucket`, `s3:PutObject`, `s3:GetObject`, `s3:DeleteObject`, and CloudWatch client access. Use least-privilege policies rather than broad administrator permissions.
 

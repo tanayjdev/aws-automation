@@ -9,5 +9,5 @@ if not buckets:
     print("No bucket but connection successful!")
 else:
     for bucket in buckets:
-        printf(f" {bucket['Name']}")
+        print(f" {bucket['Name']}")
 
